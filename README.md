@@ -1,103 +1,79 @@
-<div align="center">
+# Hi, I'm benedict👋
 
-# Hi, I'm Benedict 👋
-### AI Engineer · Machine Learning · Full-Stack Developer
+### AI Engineer | Machine Learning Engineer | Full-Stack Developer
 
-I build intelligent systems that go from **model to production**: LLM-powered applications, ML pipelines, and the full-stack products that deliver them to users.
+\<p align="left">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&width=650&lines=Building+Intelligent+AI+Systems;Exploring+Machine+Learning+%26+Deep+Learning;Developing+Scalable+Full-Stack+Applications;Turning+Ideas+Into+Real-World+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=00D9FF\&width=650\&lines=Building+Intelligent+AI+Systems;Exploring+Machine+Learning+%26+Deep+Learning;Developing+Scalable+Full-Stack+Applications;Turning+Ideas+Into+Real-World+Solutions)" /> \</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-handle)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://your-portfolio.com)
+I'm an **Artificial Intelligence and Data Science student** passionate about building intelligent applications, developing machine learning models, and engineering modern full-stack solutions.
 
-</div>
+I enjoy working at the intersection of **AI, software engineering, and data science**, transforming innovative ideas into practical technology.
 
----
-
-## 🧠 About Me
-
-- 🤖 Building **LLM-based applications** with RAG, agents, and prompt/evaluation pipelines
-- 📊 Training and deploying **ML models** for forecasting, classification, and anomaly detection
-- 🌐 Shipping **full-stack products** with modern web frameworks, APIs, and cloud databases
-- 🔭 Currently exploring **AI security, agentic systems, and applied generative AI**
-- 🤝 Open to **collaborations, hackathons, and AI engineering roles**
+- 🤖 Exploring AI Engineering, LLMs, and intelligent systems.
+- 🧠 Building machine learning and data-driven applications.
+- 🌐 Developing responsive and scalable full-stack applications.
+- 🔬 Interested in deep learning, automation, and applied AI research.
+- 🚀 Constantly learning, experimenting, and building.
 
 ---
 
-## ⚡ Tech Stack
+## 🛠️ Technical Skills
 
-**AI / ML**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+### Artificial Intelligence & Machine Learning
 
-**Full-Stack & Backend**
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge\&logo=scikitlearn\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge\&logo=tensorflow\&logoColor=white)"/> \</p>
 
-**Data, Cloud & DevOps**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+### Full-Stack Development
+
+\<p>   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/>   \<img src="[https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)"/>   \<img src="[https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white](https://img.shields.io/badge/Node.js-339933?style=for-the-badge\&logo=nodedotjs\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white](https://img.shields.io/badge/Express.js-000000?style=for-the-badge\&logo=express\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge\&logo=tailwindcss\&logoColor=white)"/> \</p>
+
+### Programming Languages
+
+\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)"/> \</p>
+
+### Databases & Developer Tools
+
+\<p>   \<img src="[https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge\&logo=postgresql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/>   \<img src="[https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge\&logo=linux\&logoColor=black)"/> \</p>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Areas of Interest
 
-### 🛡️ AEGIS: AI Security Gateway
-An AI security gateway that sits in front of LLM applications to inspect, filter, and govern requests and responses. Built for the **Clash of Commits** hackathon.
-**Stack:** Python · LLM APIs · Security Guardrails
-🔗 [GitHub](https://github.com/Benedict-a11079/your-repo)
-
-### 🧪 LabVerse: AI Virtual Laboratory
-A universal virtual laboratory web app that uses AI to guide students through hands-on experiments in a browser.
-**Stack:** Next.js · Supabase · AI Integration
-🔗 [GitHub](https://github.com/Benedict-a11079/your-repo)
-
-### 🚗 Zyvanta: Automotive Price Intelligence
-A car price comparison platform with a PostgreSQL pricing database, bulk-purchase engine, admin dashboard, and public APIs.
-**Stack:** Full-stack web · PostgreSQL · REST APIs
-🔗 [GitHub](https://github.com/Benedict-a11079/your-repo)
-
-### 📈 Startup Validation Platform
-An AI-powered business simulator using Monte Carlo methods for financial forecasting, market analysis, and scenario planning.
-**Stack:** Python · Monte Carlo Simulation · Data Visualization
-
-### 📱 Magnetic Field Mapper
-A cross-platform mobile app that maps magnetic field vectors and detects disturbances, with heatmaps, anomaly detection, and data export.
-**Stack:** Flutter · Dart · SQLite
+- Artificial Intelligence & AI Engineering
+- Machine Learning & Deep Learning
+- Generative AI & Large Language Models
+- Full-Stack Web Application Development
+- Data Science & Predictive Analytics
+- Intelligent Automation & Software Engineering
 
 ---
 
-## 📫 Let's Connect
+## 📊 GitHub Analytics
 
-I'm always happy to talk about AI engineering, ML systems, or interesting product ideas.
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Benedict-a11079&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Benedict-a11079\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Benedict-a11079&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Benedict-a11079\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-handle)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:you@example.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://your-portfolio.com)
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Benedict-a11079&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Benedict-a11079\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
-<div align="center">
+## 🌐 Let's Connect
 
-### 📊 GitHub Stats
+\<p>
+&#x20; \<a href="[https://github.com/Benedict-a11079](https://github.com/Benedict-a11079)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+&#x20; \</a>
+\</p>
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Benedict-a11079&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Benedict-a11079&layout=compact&theme=tokyonight&hide_border=true)
+📩 Open to opportunities, collaborations, innovative projects, and connecting with developers passionate about AI and technology.
 
-*"Models are only as useful as the products that deliver them."*
+---
 
-</div>
+\<p align="center">
+&#x20; \<i>"Building the future, one intelligent solution at a time."\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0072FF,100:00D9FF&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0072FF,100:00D9FF\&height=100\&section=footer)"/>
+\</p>
