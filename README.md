@@ -1,6 +1,6 @@
 \<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:05051A,30:090979,70:0072FF,100:00D4FF&height=230&section=header&text=BENEDICT&fontSize=75&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20ENGINEERING%20%7C%20INNOVATION&descSize=14&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:05051A,30:090979,70:0072FF,100:00D4FF\&height=230\&section=header\&text=BENEDICT\&fontSize=75\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20ENGINEERING%20%7C%20INNOVATION\&descSize=14\&descAlignY=60)" width="100%"/>
+    \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:05051A,30:090979,70:0072FF,100:00D4FF&height=230&section=header&text=BENEDICT&fontSize=75&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20ENGINEERING%20%7C%20INNOVATION&descSize=14&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:05051A,30:090979,70:0072FF,100:00D4FF\&height=230\&section=header\&text=BENEDICT\&fontSize=75\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20ENGINEERING%20%7C%20INNOVATION\&descSize=14\&descAlignY=60)" width="100%"/>
 
 \<br/>
 
