@@ -1,106 +1,124 @@
-<div align="center">
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,100:00D4FF&height=200&section=header&text=BENEDICT&fontSize=65&fontColor=FFFFFF&animation=fadeIn" width="100%">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:05051A,30:090979,70:0072FF,100:00D4FF&height=230&section=header&text=BENEDICT&fontSize=75&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20ENGINEERING%20%7C%20INNOVATION&descSize=14&descAlignY=60](https://capsule-render.vercel.app/api?type=waving\&color=0:05051A,30:090979,70:0072FF,100:00D4FF\&height=230\&section=header\&text=BENEDICT\&fontSize=75\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=ARTIFICIAL%20INTELLIGENCE%20%7C%20ENGINEERING%20%7C%20INNOVATION\&descSize=14\&descAlignY=60)" width="100%"/>
 
-# BENEDICT
+\<br/>
 
-### AI ENGINEER | MACHINE LEARNING | FULL STACK
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2000&pause=700&color=00D4FF&center=true&vCenter=true&width=800&height=80&lines=Hey%2C+I](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=21\&duration=2000\&pause=700\&color=00D4FF\&center=true\&vCenter=true\&width=800\&height=80\&lines=Hey%2C+I)'m+Benedict+%F0%9F%91%8B;AI+Engineer+in+the+Making+%F0%9F%A4%96;Machine+Learning+Enthusiast+%F0%9F%A7%A0;Full+Stack+Developer+%F0%9F%8C%90;Building+the+Future+with+Code+%E2%9A%A1" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2500&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Building+Intelligent+Systems;Exploring+Generative+AI;Engineering+Full+Stack+Applications;Turning+Ideas+Into+Reality"/>
+\<br/>
 
-**Think. Engineer. Innovate. Repeat.**
+\<img src="[https://img.shields.io/badge/AI-ENGINEERING-00D4FF?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/AI-ENGINEERING-00D4FF?style=for-the-badge\&logo=openai\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/MACHINE-LEARNING-7C3AED?style=for-the-badge&logo=tensorflow&logoColor=white](https://img.shields.io/badge/MACHINE-LEARNING-7C3AED?style=for-the-badge\&logo=tensorflow\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/FULL-STACK-0072FF?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/FULL-STACK-0072FF?style=for-the-badge\&logo=react\&logoColor=white)"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Benedict--a11079-181717?style=for-the-badge&logo=github)](https://github.com/Benedict-a11079)
-![Focus](https://img.shields.io/badge/Focus-AI%20Engineering-00D4FF?style=for-the-badge)
+\<br/>\<br/>
 
-</div>
+### `> Think beyond limits. Build beyond expectations.`
 
----
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=7C3AED&center=true&vCenter=true&width=650&lines=Learning+%E2%86%92+Experimenting+%E2%86%92+Engineering;Transforming+ideas+into+intelligent+solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=14\&duration=3000\&pause=1000\&color=7C3AED\&center=true\&vCenter=true\&width=650\&lines=Learning+%E2%86%92+Experimenting+%E2%86%92+Engineering;Transforming+ideas+into+intelligent+solutions)." />
 
-## 👨‍💻 About Me
-
-I'm Benedict, an Artificial Intelligence and Data Science student passionate about building intelligent applications and scalable software.
-
-- 🤖 Artificial Intelligence & Generative AI
-- 🧠 Machine Learning & Deep Learning
-- 🌐 Full-Stack Development
-- ⚡ Edge AI & Robotics
-- 🚀 Building practical technology projects
+\</div>
 
 ---
 
-## 🛠️ Technology Arsenal
+## ⚡ WHO AM I?
 
-<div align="center">
+```python
+class Benedict:
 
-**AI & Machine Learning**
+    name = "Benedict"
+    field = "Artificial Intelligence & Data Science"
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas)
+    expertise = [
+        "AI Engineering",
+        "Machine Learning",
+        "Generative AI",
+        "Full Stack Development",
+        "Intelligent Systems"
+    ]
 
-**Full-Stack Development**
+    currently = "Building innovative technology"
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss)
+    motto = "Never stop experimenting."
+```
 
-**Databases & Tools**
+I'm an AI and Data Science student passionate about designing intelligent systems, developing scalable applications, and exploring emerging technologies.
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode)
-
-</div>
+I believe in learning through experimentation and turning technical ideas into practical engineering solutions.
 
 ---
 
-## 🚀 Featured Projects
+## 🧬 MY TECHNOLOGY UNIVERSE
 
-<table>
-<tr>
-<td width="50%">
+\<div align="center">
+
+### 🤖 Artificial Intelligence & ML
+
+\<img src="[https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark](https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn\&theme=dark)" />
+
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy)"/> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas)"/> \<img src="[https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/LLMs-00A6ED?style=for-the-badge](https://img.shields.io/badge/LLMs-00A6ED?style=for-the-badge)"/>
+
+### 🌐 Full Stack Development
+
+\<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,tailwind,nodejs,express\&theme=dark)"/>
+
+### ⚙️ Programming & Databases
+
+\<img src="[https://skillicons.dev/icons?i=python,c,js,postgres,mysql,sqlite&theme=dark](https://skillicons.dev/icons?i=python,c,js,postgres,mysql,sqlite\&theme=dark)"/>
+
+### 🛠️ Tools & Platforms
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux,vercel,androidstudio,arduino&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux,vercel,androidstudio,arduino\&theme=dark)"/>
+
+### 🦾 Robotics & Edge Computing
+
+\<img src="[https://skillicons.dev/icons?i=ros,raspberrypi,cpp&theme=dark](https://skillicons.dev/icons?i=ros,raspberrypi,cpp\&theme=dark)"/>
+
+\</div>
+
+---
+
+## 🚀 PROJECTS IN MY ENGINEERING LAB
+
+\<div align="center">
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1000&color=00D4FF&center=true&vCenter=true&width=600&lines=Ideas+become+experiments.;Experiments+become+engineering.;Engineering+becomes+innovation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=17\&pause=1000\&color=00D4FF\&center=true\&vCenter=true\&width=600\&lines=Ideas+become+experiments.;Experiments+become+engineering.;Engineering+becomes+innovation)."/>
+
+\</div>
+
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
 ### 🚘 ZYVANTA
 
-**Automotive Marketplace**
+**Automotive Intelligence Marketplace**
 
-Dealer price comparison and automotive price transparency platform.
+Dealer price comparison and transparent automotive marketplace.
 
-- Multi-dealer comparison
+- Dealer comparison
 - Hidden charge visibility
 - Smart Deal Lock
 - Negotiation workflow
 
 `React` `Node.js` `PostgreSQL`
 
-</td>
-<td width="50%">
+\</td>
+\<td width="50%" valign="top">
 
 ### 🧠 LEARNMATE AI
 
-**Personalized AI Learning**
+**On-Device AI Learning**
 
-Offline-first AI-powered learning companion.
+Offline personalized learning companion.
 
-- Personalized pathways
-- Game-based learning
+- Adaptive learning
+- Game-based education
 - Indian languages
-- On-device AI
+- On-device LLM
 
 `Kotlin` `Llama` `ExecuTorch`
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
 ### 🤖 SYNAPSE-MESH
 
@@ -108,39 +126,39 @@ Offline-first AI-powered learning companion.
 
 Decentralized coordination architecture for AMR fleets.
 
-- Multi-robot coordination
 - Distributed communication
+- Multi-robot coordination
 - Edge intelligence
 - Congestion advisory
 
 `ROS 2` `Zenoh` `Python` `C++`
 
-</td>
-<td width="50%">
+\</td>
+\<td width="50%" valign="top">
 
 ### 🎙️ JARVIS 2.0
 
 **Offline Personal AI Assistant**
 
-Voice-enabled desktop AI assistant.
+Voice-powered local AI desktop assistant.
 
 - Wake-word detection
 - Local LLM
-- Speech recognition
+- Voice recognition
 - Persistent memory
 
 `Python` `Qwen3` `Ollama` `SQLite`
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
 ### 🧭 MAGNAV
 
-**Indoor Navigation Research**
+**Magnetic Indoor Navigation**
 
-Magnetic-field-assisted smartphone navigation.
+Magnetic-field-assisted indoor positioning research.
 
 - Magnetic mapping
 - Sensor integration
@@ -149,14 +167,14 @@ Magnetic-field-assisted smartphone navigation.
 
 `Android` `IMU` `Python`
 
-</td>
-<td width="50%">
+\</td>
+\<td width="50%" valign="top">
 
 ### 🦾 VOICE-CONTROLLED RC JEEP
 
 **Embedded Robotics**
 
-Arduino-powered robotic vehicle.
+Arduino-based robotic vehicle.
 
 - Voice commands
 - Bluetooth control
@@ -165,84 +183,100 @@ Arduino-powered robotic vehicle.
 
 `Arduino` `C++` `HC-05`
 
-</td>
-</tr>
-</table>
+\</td>
+\</tr>
+\</table>
 
-<div align="center">
+\<div align="center">
 
-[![Explore Projects](https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-00D4FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Benedict-a11079?tab=repositories)
+\<a href="[https://github.com/Benedict-a11079?tab=repositories](https://github.com/Benedict-a11079?tab=repositories)">
+\<img src="[https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00D4FF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-00D4FF?style=for-the-badge\&logo=github\&logoColor=black)"/>
+\</a>
 
-</div>
+\</div>
 
 ---
 
-## 🏆 Certifications
+## 🏆 CERTIFICATIONS
 
-<div align="center">
+\<div align="center">
 
-<img src="https://img.shields.io/badge/ORACLE-AI_DATABASE_CERTIFIED-FF0000?style=for-the-badge&logo=oracle&logoColor=white">
+\<img src="[https://img.shields.io/badge/ORACLE-AI_DATABASE_CERTIFIED-FF0000?style=for-the-badge&logo=oracle&logoColor=white](https://img.shields.io/badge/ORACLE-AI_DATABASE_CERTIFIED-FF0000?style=for-the-badge\&logo=oracle\&logoColor=white)"/>
 
 ### Oracle AI Database Certified Foundations Associate
 
-**Achieved: 11 December 2026**
+**11 December 2026**
 
-</div>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-### Developer Statistics
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Benedict-a11079&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Benedict-a11079&layout=compact&theme=tokyonight&hide_border=true">
-
-### Contribution Streak
-
-<img width="75%" src="https://streak-stats.demolab.com?user=Benedict-a11079&theme=tokyonight&hide_border=true">
-
-### Contribution Activity
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Benedict-a11079&theme=tokyo-night&hide_border=true">
-
-### GitHub Trophies
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=Benedict-a11079&theme=tokyonight&no-frame=true&no-bg=true&column=4">
-
-</div>
+\</div>
 
 ---
 
-## 🎯 Currently Exploring
+## 📊 LIVE GITHUB DASHBOARD
 
-| Domain | Focus |
-|---|---|
-| 🤖 AI Engineering | LLMs, Generative AI, AI Agents |
-| 🧠 Machine Learning | Deep Learning, Predictive Analytics |
-| 🌐 Full Stack | Backend, APIs, Web Applications |
-| ⚡ Edge AI | On-device Intelligence |
-| 🦾 Robotics | ROS 2, Autonomous Systems |
+\<div align="center">
+
+### ⚡ Developer Statistics
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Benedict-a11079&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Benedict-a11079\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Benedict-a11079&layout=donut&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Benedict-a11079\&layout=donut\&theme=tokyonight\&hide_border=true)"/>
+
+\<br/>\<br/>
+
+### 🔥 Coding Consistency
+
+\<img width="75%" src="[https://streak-stats.demolab.com?user=Benedict-a11079&theme=tokyonight&hide_border=true&background=0D1117&ring=00D4FF&fire=00D4FF&currStreakLabel=00D4FF](https://streak-stats.demolab.com?user=Benedict-a11079\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=00D4FF\&fire=00D4FF\&currStreakLabel=00D4FF)"/>
+
+\<br/>\<br/>
+
+### 🌌 Contribution Universe
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=Benedict-a11079&bg_color=0D1117&color=00D4FF&line=7C3AED&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Benedict-a11079\&bg_color=0D1117\&color=00D4FF\&line=7C3AED\&point=FFFFFF\&area=true\&hide_border=true)"/>
+
+\<br/>\<br/>
+
+### 🏅 Achievement Wall
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=Benedict-a11079&theme=tokyonight&no-frame=true&no-bg=true&column=4](https://github-profile-trophy.vercel.app/?username=Benedict-a11079\&theme=tokyonight\&no-frame=true\&no-bg=true\&column=4)"/>
+
+\</div>
 
 ---
 
-## 🌐 Connect With Me
+## 🎯 CURRENTLY EXPLORING
 
-<div align="center">
+\<div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Benedict-a11079)
+| Domain              | Exploration                          |
+| :------------------ | :----------------------------------- |
+| 🤖 AI Engineering   | LLMs, AI Agents, Generative AI       |
+| 🧠 Machine Learning | Deep Learning, Predictive Analytics  |
+| 🌐 Full Stack       | Backend, APIs, Scalable Applications |
+| ⚡ Edge AI           | On-device Intelligence               |
+| 🦾 Robotics         | ROS 2, Autonomous Systems            |
 
-<!-- Add your LinkedIn URL when ready -->
+\</div>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Benedict-a11079&label=PROFILE+VIEWS&color=00D4FF&style=for-the-badge)
+---
 
-**OPEN TO COLLABORATIONS • INNOVATIVE PROJECTS • TECHNICAL OPPORTUNITIES**
+## 🌐 CONNECT WITH ME
 
-### "Building intelligent solutions. Engineering tomorrow."
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,100:00D4FF&height=120&section=footer" width="100%">
+\<a href="[https://github.com/Benedict-a11079](https://github.com/Benedict-a11079)">
+\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\</a>
 
-</div>
+\<!-- Add your LinkedIn profile URL here -->
+
+\<img src="[https://komarev.com/ghpvc/?username=Benedict-a11079&label=PROFILE+VISITORS&color=00D4FF&style=for-the-badge](https://komarev.com/ghpvc/?username=Benedict-a11079\&label=PROFILE+VISITORS\&color=00D4FF\&style=for-the-badge)"/>
+
+\<br/>\<br/>
+
+### `BUILD. BREAK. LEARN. REPEAT.`
+
+**Building intelligent solutions. Engineering tomorrow.**
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:05051A,40:090979,100:00D4FF&height=160&section=footer&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:05051A,40:090979,100:00D4FF\&height=160\&section=footer\&animation=fadeIn)" width="100%"/>
+
+\</div>
